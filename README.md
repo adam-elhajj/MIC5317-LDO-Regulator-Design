@@ -25,10 +25,10 @@ This repository contains a complete, manufacturing-ready 2-layer PCB design for 
 
 ## Visuals & Renders
 ### 3D PCB Render (Altium Designer)
-![PCB 3D Render](Docs/PCB_3D_Render.png)
+<img width="946" height="479" alt="Screenshot 2026-07-19 124347" src="https://github.com/user-attachments/assets/07c10c26-4e7a-43a9-b6df-318c118581d0" />
 
 ### Schematic Design
-![Schematic Screenshot](Docs/LDO_Converter_Schematic.pdf)
+<img width="854" height="293" alt="image" src="https://github.com/user-attachments/assets/bf61a641-e54f-4aa6-8274-11721745696e" />
 
 ---
 
