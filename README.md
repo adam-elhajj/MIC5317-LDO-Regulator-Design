@@ -3,7 +3,7 @@
 ## Project Overview
 This repository contains a complete 2-layer PCB design for a 5V-to-3.3V Low Dropout (LDO) linear regulator module utilizing the **MIC5317**. This is a design-and-simulation exercise, not fabricated. The project serves as an end-to-end hardware design exercise focusing on component selection, power integrity layout, simulation-based verification, and manufacturing output generation using **Altium Designer**.
 
-**Project Status:** Design Complete & Verified via Simulation (Not Fabricated).
+**Project Status:** Design Complete; ERC and DRC Passed (Not Fabricated).
 
 ---
 
@@ -41,7 +41,7 @@ Because this is a design-only portfolio piece, physical bench testing was not pe
 
 ### 2. LTspice Transient Analysis (Optional Target)
 * **Test Condition:** 5V Input with a 100mV peak-to-peak ripple at 100kHz, driving a 150mA step load.
-* **Result:** The simulation confirms stable 3.3V DC regulation with nominal output ripple well within target parameters, validating the choice of output capacitance.
+* **Result:** LTspice simulation is in progress. Transient response and ripple validation are still to do.
 
 ---
 
