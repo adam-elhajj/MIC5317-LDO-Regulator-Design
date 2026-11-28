@@ -1,7 +1,7 @@
 # 5V-to-3.3V LDO Regulator Module (Design & Simulation)
 
 ## Project Overview
-This repository contains a complete, manufacturing-ready 2-layer PCB design for a 5V-to-3.3V Low Dropout (LDO) linear regulator module utilizing the **MIC5317**. The project serves as an end-to-end hardware design exercise focusing on component selection, power integrity layout, simulation-based verification, and manufacturing output generation using **Altium Designer**.
+This repository contains a complete 2-layer PCB design for a 5V-to-3.3V Low Dropout (LDO) linear regulator module utilizing the **MIC5317**. This is a design-and-simulation exercise, not fabricated. The project serves as an end-to-end hardware design exercise focusing on component selection, power integrity layout, simulation-based verification, and manufacturing output generation using **Altium Designer**.
 
 **Project Status:** Design Complete & Verified via Simulation (Not Fabricated).
 
@@ -52,7 +52,7 @@ Because this is a design-only portfolio piece, physical bench testing was not pe
 - [x] Route 2-layer layout with a dedicated, unbroken bottom ground plane.
 - [x] Use via-stitching on ground pads to minimize return path loops.
 - [x] Pass 100% of Altium Design Rule Checks (DRC).
-- [x] Export manufacturing-ready Gerber X2 and NC Drill files.
+- [x] Export Gerber X2 and NC Drill files.
 - [ ] Validate transient response and ripple attenuation via LTspice simulation.
 - [ ] Physical fabrication, assembly, and oscilloscope bench validation *(Future Phase)*.
 
